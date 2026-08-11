@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "antd-docs": {
+      "command": "node",
+      "args": ["/Users/trigkit4/mcp-demo/dist/index.js"]
+    },
+    "weather": {
+      "command": "node",
+      "args": ["/Users/trigkit4/mcp-demo/dist/weather.js"]
+    }
+  }
+}

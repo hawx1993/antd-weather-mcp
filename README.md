@@ -83,6 +83,16 @@ MCP Server → Agent: {"content":[...]}
 
 ## MCP 客户端配置
 
+当前项目根目录已经提供 `.mcp.json`，其中同时配置了 `antd-docs` 和 `weather`。先构建项目：
+
+```bash
+npm run build
+```
+
+然后在这个项目根目录启动 Claude Code，它会读取根目录的 `.mcp.json`。如果把配置复制到其他项目，需要把 `args` 中的路径改成已发布的 GitHub/npm 启动命令，或者改成新的绝对路径。
+
+注意：`.mcp.json` 是 Claude Code 的项目级配置；Codex 不会自动读取它。Codex 需要单独执行 `codex mcp add`，或配置 `~/.codex/config.toml`。
+
 构建后，将下面配置加入客户端的 MCP 配置文件，并把路径替换为本项目的绝对路径：
 
 ```json
